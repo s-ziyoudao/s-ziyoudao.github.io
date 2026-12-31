@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#FFC53D"/>
+  <circle cx="32" cy="34" r="22" fill="#FFF8E8" stroke="#1F2A37" stroke-width="3"/>
+  <text x="32" y="45" text-anchor="middle" font-family="'Kaiti SC','STKaiti',serif" font-weight="700" font-size="34" fill="#1F2A37">字</text>
+  <path d="M38 9c4-4 9-4 13-1-2 5-7 7-13 1Z" fill="#4DA56B" stroke="#1F2A37" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
